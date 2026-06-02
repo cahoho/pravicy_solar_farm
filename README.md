@@ -1,0 +1,1 @@
+# pravicy_solar_farm
